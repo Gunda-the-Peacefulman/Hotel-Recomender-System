@@ -1,0 +1,27 @@
+# Large raw data file — download separately from Kaggle
+data/raw/Hotel_Reviews.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*_executed.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.txt
+src/inspect_clean.py
+src/get_versions.py
+src/run_nb02.py
+src/run_nb03.py
+src/run_nb04.py
